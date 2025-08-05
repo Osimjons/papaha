@@ -1,0 +1,351 @@
+/* Секция брендинга */
+.brandingSection {
+  padding: var(--section-padding);
+  background: var(--gradient-light);
+  position: relative;
+}
+
+.container {
+  max-width: var(--container-max-width);
+  margin: 0 auto;
+  padding: 0 20px;
+}
+
+.header {
+  text-align: center;
+  margin-bottom: 4rem;
+}
+
+.subtitle {
+  font-size: 0.875rem;
+  font-weight: 600;
+  color: var(--accent-teal);
+  text-transform: uppercase;
+  letter-spacing: 0.1em;
+  margin-bottom: 1rem;
+  display: block;
+}
+
+.title {
+  font-size: 2.5rem;
+  font-weight: 700;
+  color: #1e293b;
+  line-height: 1.2;
+  margin: 0;
+}
+
+.description {
+  font-size: 1.125rem;
+  line-height: 1.7;
+  color: var(--text-muted);
+  max-width: 600px;
+  margin: 0 auto;
+}
+
+/* Сетка логотипов */
+.logoGrid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+  gap: 3rem;
+}
+
+.logoCategory {
+  background: var(--warm-white);
+  padding: 2rem;
+  border-radius: var(--radius-xl);
+  box-shadow: var(--shadow-soft);
+  border: 1px solid rgba(14, 184, 166, 0.1);
+}
+
+.categoryTitle {
+  font-size: 1.25rem;
+  font-weight: 600;
+  color: var(--text-dark);
+  margin-bottom: 1.5rem;
+  text-align: center;
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+}
+
+.logoItems {
+  display: flex;
+  flex-direction: column;
+  gap: 1.5rem;
+}
+
+.logoItem {
+  text-align: center;
+  padding: 1rem;
+  background: var(--soft-gray);
+  border-radius: var(--radius-lg);
+  transition: var(--transition-normal);
+}
+
+.logoItem:hover {
+  transform: translateY(-2px);
+  box-shadow: var(--shadow-medium);
+}
+
+.logoItem h4 {
+  font-size: 0.875rem;
+  font-weight: 500;
+  color: var(--text-muted);
+  margin-bottom: 1rem;
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+}
+
+.logoSvg {
+  max-width: 200px;
+  width: 100%;
+  height: auto;
+  filter: drop-shadow(var(--shadow-soft));
+}
+
+.logoPng {
+  max-width: 150px;
+  width: 100%;
+  height: auto;
+  border-radius: var(--radius-md);
+  box-shadow: var(--shadow-soft);
+}
+
+.logo2x {
+  max-width: 120px;
+  width: 100%;
+  height: auto;
+  border-radius: var(--radius-md);
+  box-shadow: var(--shadow-soft);
+}
+
+/* Секция ассортимента */
+.assortmentSection {
+  padding: var(--section-padding);
+  background: var(--gradient-water);
+  position: relative;
+  overflow: hidden;
+}
+
+.assortmentImage {
+  position: relative;
+  max-width: 800px;
+  margin: 0 auto;
+  border-radius: var(--radius-xl);
+  overflow: hidden;
+  box-shadow: var(--shadow-large);
+}
+
+.fullAssortment {
+  width: 100%;
+  height: auto;
+  display: block;
+}
+
+.imageOverlay {
+  position: absolute;
+  bottom: 0;
+  left: 0;
+  right: 0;
+  background: linear-gradient(transparent, rgba(0, 0, 0, 0.8));
+  color: var(--warm-white);
+  padding: 2rem;
+  text-align: center;
+}
+
+.imageOverlay h3 {
+  font-size: 1.5rem;
+  font-weight: 700;
+  margin-bottom: 0.5rem;
+  color: var(--warm-white);
+}
+
+.imageOverlay p {
+  font-size: 1rem;
+  color: rgba(255, 255, 255, 0.9);
+  margin: 0;
+}
+
+/* Адаптивность */
+@media (max-width: 768px) {
+  .logoGrid {
+    grid-template-columns: 1fr;
+    gap: 2rem;
+  }
+
+  .logoCategory {
+    padding: 1.5rem;
+  }
+
+  .logoItems {
+    gap: 1rem;
+  }
+
+  .logoItem {
+    padding: 0.75rem;
+  }
+
+  .logoSvg {
+    max-width: 150px;
+  }
+
+  .logoPng {
+    max-width: 120px;
+  }
+
+  .logo2x {
+    max-width: 100px;
+  }
+
+  .assortmentImage {
+    margin: 0 1rem;
+  }
+
+  .imageOverlay {
+    padding: 1.5rem;
+  }
+
+  .imageOverlay h3 {
+    font-size: 1.25rem;
+  }
+}
+
+@media (max-width: 480px) {
+  .container {
+    padding: 0 16px;
+  }
+
+  .logoCategory {
+    padding: 1rem;
+  }
+
+  .logoItem h4 {
+    font-size: 0.75rem;
+  }
+
+  .logoSvg {
+    max-width: 120px;
+  }
+
+  .logoPng {
+    max-width: 100px;
+  }
+
+  .logo2x {
+    max-width: 80px;
+  }
+
+  .imageOverlay {
+    padding: 1rem;
+  }
+
+  .imageOverlay h3 {
+    font-size: 1.125rem;
+  }
+}
+
+.section {
+  padding: 80px 0;
+  background: linear-gradient(135deg, #f8fafc 0%, #e2e8f0 100%);
+}
+
+.section:nth-child(even) {
+  background: linear-gradient(135deg, #ffffff 0%, #f1f5f9 100%);
+}
+
+.content {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 60px;
+  align-items: center;
+}
+
+.textBlock {
+  display: flex;
+  flex-direction: column;
+  gap: 24px;
+}
+
+.text {
+  font-size: 1.125rem;
+  line-height: 1.7;
+  color: #475569;
+  margin: 0;
+}
+
+.imageBlock {
+  position: relative;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 300px;
+}
+
+.loadingPlaceholder {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 12px;
+  color: #64748b;
+  font-size: 14px;
+  z-index: 1;
+}
+
+.loadingSpinner {
+  width: 32px;
+  height: 32px;
+  border: 3px solid #e2e8f0;
+  border-top: 3px solid #3b82f6;
+  border-radius: 50%;
+  animation: spin 1s linear infinite;
+}
+
+@keyframes spin {
+  0% {
+    transform: rotate(0deg);
+  }
+
+  100% {
+    transform: rotate(360deg);
+  }
+}
+
+.image {
+  max-width: 100%;
+  height: auto;
+  border-radius: 16px;
+  box-shadow: 0 20px 40px rgba(0, 0, 0, 0.1);
+  transition: transform 0.3s ease, opacity 0.3s ease;
+  opacity: 1;
+}
+
+.image.loading {
+  opacity: 0;
+}
+
+.image:hover {
+  transform: scale(1.05);
+}
+
+@media (max-width: 768px) {
+  .section {
+    padding: 60px 0;
+  }
+
+  .content {
+    grid-template-columns: 1fr;
+    gap: 40px;
+    text-align: center;
+  }
+
+  .title {
+    font-size: 2rem;
+  }
+
+  .text {
+    font-size: 1rem;
+  }
+}
